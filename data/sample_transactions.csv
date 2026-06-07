@@ -1,0 +1,11 @@
+date,property,account,account_name,vendor,description,amount
+2026-05-02,Property A,71000,Repairs & Maintenance,ABC HVAC,Replace condenser unit in building 3,4850.00
+2026-05-03,Property B,71000,Repairs & Maintenance,Rapid Plumbing,Water heater replacement unit 204,1350.00
+2026-05-04,Property C,70090,Fire & Security,Safe Alarm Co,Monthly fire monitoring service,250.00
+2026-05-05,Property A,53000,Resident Charges,Spectrum,Cable rebill for resident units,900.00
+2026-05-07,Property D,71000,Repairs & Maintenance,Pool Pros,Monthly pool service contract,650.00
+2026-05-09,Property E,72000,Contract Services,Clean Team,Housekeeping for vacant unit turn,475.00
+2026-05-11,Property B,71000,Repairs & Maintenance,Electric Now,Install new electrical panel,2250.00
+2026-05-12,Property C,65000,Office Supplies,Amazon,Dog waste bags for amenity stations,120.00
+2026-05-15,Property A,71000,Repairs & Maintenance,ABC HVAC,Thermostat replacement in leasing office,180.00
+2026-05-16,Property E,53000,Resident Charges,Apartments.com,Advertising invoice,300.00

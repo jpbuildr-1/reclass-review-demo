@@ -1,0 +1,7 @@
+rule_name,keywords,suggested_account,suggested_account_name,confidence,reason
+HVAC Capital Review,condenser unit|hvac replacement|compressor,71680,HVAC Capital Expense,High,Large HVAC-related replacements may need capital review.
+Water Heater Capital Review,water heater replacement|replace water heater,71690,Plumbing Capital Expense,High,Water heater replacements may need capital review.
+Electrical Capital Review,electrical panel|breaker panel|main panel,71670,Electrical Capital Expense,Medium,Electrical installation work may need capital review.
+Cable Rebill Review,cable rebill|internet rebill|resident cable,53030,Utility Rebill Income,High,Resident cable or internet rebills may belong in utility rebill income.
+Amenity Supplies Review,dog waste bags|pet bags|amenity station,70080,Amenity Supplies,Medium,Amenity station supplies may need review for proper classification.
+Pool Contract Review,monthly pool service|pool contract,72010,Pool Contract Services,Medium,Recurring pool service may belong in contract services instead of repairs.

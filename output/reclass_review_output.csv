@@ -1,0 +1,11 @@
+date,property,account,account_name,vendor,description,amount,review_status,matched_keyword,rule_name,suggested_account,suggested_account_name,confidence,reason
+2026-05-02,Property A,71000,Repairs & Maintenance,ABC HVAC,Replace condenser unit in building 3,4850.00,Flagged,condenser unit,HVAC Capital Review,71680,HVAC Capital Expense,High,Large HVAC-related replacements may need capital review.
+2026-05-03,Property B,71000,Repairs & Maintenance,Rapid Plumbing,Water heater replacement unit 204,1350.00,Flagged,water heater replacement,Water Heater Capital Review,71690,Plumbing Capital Expense,High,Water heater replacements may need capital review.
+2026-05-04,Property C,70090,Fire & Security,Safe Alarm Co,Monthly fire monitoring service,250.00,No flag,,,,,,
+2026-05-05,Property A,53000,Resident Charges,Spectrum,Cable rebill for resident units,900.00,Flagged,cable rebill,Cable Rebill Review,53030,Utility Rebill Income,High,Resident cable or internet rebills may belong in utility rebill income.
+2026-05-07,Property D,71000,Repairs & Maintenance,Pool Pros,Monthly pool service contract,650.00,Flagged,monthly pool service,Pool Contract Review,72010,Pool Contract Services,Medium,Recurring pool service may belong in contract services instead of repairs.
+2026-05-09,Property E,72000,Contract Services,Clean Team,Housekeeping for vacant unit turn,475.00,No flag,,,,,,
+2026-05-11,Property B,71000,Repairs & Maintenance,Electric Now,Install new electrical panel,2250.00,Flagged,electrical panel,Electrical Capital Review,71670,Electrical Capital Expense,Medium,Electrical installation work may need capital review.
+2026-05-12,Property C,65000,Office Supplies,Amazon,Dog waste bags for amenity stations,120.00,Flagged,dog waste bags,Amenity Supplies Review,70080,Amenity Supplies,Medium,Amenity station supplies may need review for proper classification.
+2026-05-15,Property A,71000,Repairs & Maintenance,ABC HVAC,Thermostat replacement in leasing office,180.00,No flag,,,,,,
+2026-05-16,Property E,53000,Resident Charges,Apartments.com,Advertising invoice,300.00,No flag,,,,,,
